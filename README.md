@@ -1,16 +1,77 @@
-# React + Vite
+Student Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+About the Project
 
-Currently, two official plugins are available:
+The Student Management System is a web application developed using React JS, HTML, CSS, and JavaScript. It helps users manage student information easily by providing options to add, view, edit, delete, and search student records.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features
 
-## React Compiler
+Add Student: Register new students with name, department, and email.
+View Students: Display all student details in a table.
+Edit Student: Update existing student information.
+Delete Student: Remove student records.
+Search Student: Search students by their name.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Technologies Used
 
-## Expanding the ESLint configuration
+HTML
+CSS
+JavaScript
+React JS
+Vite
+Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+Student-Management-System/
+│
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+Installation and Setup
+Clone the repository:
+
+bash
+git clone YOUR_REPOSITORY_URL
+
+Navigate to the project folder:
+
+bash
+cd Student-Management-System
+
+Install dependencies:
+
+bash
+npm install
+
+Run the project:
+
+bash
+npm run dev
+
+Open the localhost URL displayed in the terminal.
+How It Works
+Enter the student's name, department, and email.
+Click the Add Student button.
+Student details will appear in the table.
+Click Edit to update student information.
+Click Delete to remove a student record.
+Use the search box to find students by name.
+Future Improvements
+Connect the application to a database.
+Add student login and registration.
+Store student details permanently.
+Add form validation.
+
+Conclusion
+
+This project provides a simple and user-friendly way to manage student records using React JS. It helps beginners understand React concepts such as components, useState, events, map(), and filter().
+
+Developed as a Student Management System Project using React JS.
